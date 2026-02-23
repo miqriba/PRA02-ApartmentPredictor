@@ -29,7 +29,7 @@ class ApartmentPredictorApplicationTests {
 
         Apartment apartment1 = new Apartment();
         apartment1.setArea(5);
-        apartment1.setAirconditioning("yes");
+        apartment1.setAirConditioning("yes");
         // ....
         apartmentRepository.save(apartment1);
         System.out.println("Apartment saved: " + apartment1);

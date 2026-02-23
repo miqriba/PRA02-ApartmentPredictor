@@ -26,15 +26,18 @@ public class PopulateDB {
     // orchestrator
     public int populateAll(int qty) {
 
-        // 1 populate Apartments > List
-        // 2 populate Schools > List
-        // 3 assignSchoolsToApartments
-        // 4 populate Reviewers > List
-        // 5 populate Reviews (very general description, valid for all apartments) and assign Reviewers
-        // 6 assign Reviews to Apartments
-        // 7 populate Owners
-        // 8 populate PropertyContracts assign Owners and Apartments
-        // 9 check and return qty of created objects
+        // 1 Populate Apartments > List
+        // 2 Populate Schools > List
+        // 3 AssignSchoolsToApartments
+
+        // 4 Populate Reviewers > List
+        // 5 Create Reviews (very general description, valid for all apartments) and assign Reviewers
+        // DO NOT SAVE TO DB!
+        // 6 Assign Reviewers to Reviews
+        // 7 Assign reviews to Apartments
+        // 8 Populate Owners
+        // 9 Populate PropertyContracts assign Owners and Apartments
+        // 10 check and return qty of created objects
 
 
         return 0;

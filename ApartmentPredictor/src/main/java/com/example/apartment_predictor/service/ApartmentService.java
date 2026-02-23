@@ -6,7 +6,6 @@ import com.example.apartment_predictor.repository.ApartmentRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
 import java.util.Optional;
 
 @Service
@@ -49,10 +48,10 @@ public class ApartmentService {
         if (apartment.getGuestroom() != null) existing.setGuestroom(apartment.getGuestroom());
         if (apartment.getBasement() != null) existing.setBasement(apartment.getBasement());
         if (apartment.getHotwaterheating() != null) existing.setHotwaterheating(apartment.getHotwaterheating());
-        if (apartment.getAirconditioning() != null) existing.setAirconditioning(apartment.getAirconditioning());
+        if (apartment.getAirConditioning() != null) existing.setAirConditioning(apartment.getAirConditioning());
         if (apartment.getParking() != null) existing.setParking(apartment.getParking());
-        if (apartment.getPrefarea() != null) existing.setPrefarea(apartment.getPrefarea());
-        if (apartment.getFurnishingstatus() != null) existing.setFurnishingstatus(apartment.getFurnishingstatus());
+        if (apartment.getPrefArea() != null) existing.setPrefArea(apartment.getPrefArea());
+        if (apartment.getFurnishingStatus() != null) existing.setFurnishingStatus(apartment.getFurnishingStatus());
 
         if (apartment.getReviews() != null) {
             existing.setReviews(apartment.getReviews());

@@ -24,7 +24,7 @@ public class ApartmentInherenceTest {
         apartment.setStories(2);
         apartment.setBasement("Yes");
         apartment.setMainroad("Yes");
-        apartment.setPrefarea("Yes");
+        apartment.setPrefArea("Yes");
         apartment.setGuestroom("Yes");
         apartment.setParking(2);
 
@@ -39,7 +39,7 @@ public class ApartmentInherenceTest {
         house.setGarageQty(2);
         house.setRoofType("Tile");
 
-        house.setAirconditioning("Yes");
+        house.setAirConditioning("Yes");
         house.setArea(100);
 
         System.out.println(house);
@@ -55,7 +55,7 @@ public class ApartmentInherenceTest {
         duplex.setStories(2);
         duplex.setBasement("Yes");
         duplex.setMainroad("Yes");
-        duplex.setPrefarea("Yes");
+        duplex.setPrefArea("Yes");
         duplex.setGuestroom("Yes");
         duplex.setParking(2);
 
@@ -79,7 +79,7 @@ public class ApartmentInherenceTest {
         apartment.setStories(2);
         apartment.setBasement("Yes");
         apartment.setMainroad("Yes");
-        apartment.setPrefarea("Yes");
+        apartment.setPrefArea("Yes");
         apartment.setGuestroom("Yes");
         apartment.setParking(2);
 
@@ -94,7 +94,7 @@ public class ApartmentInherenceTest {
         ((House) house).setGarageQty(2);
         ((House) house).setRoofType("Tile");
 
-        house.setAirconditioning("Yes");
+        house.setAirConditioning("Yes");
         house.setArea(100);
 
         System.out.println(house);
@@ -110,7 +110,7 @@ public class ApartmentInherenceTest {
         duplex.setStories(2);
         duplex.setBasement("Yes");
         duplex.setMainroad("Yes");
-        duplex.setPrefarea("Yes");
+        duplex.setPrefArea("Yes");
         duplex.setGuestroom("Yes");
         duplex.setParking(2);
 
@@ -136,7 +136,7 @@ public class ApartmentInherenceTest {
         apartment.setStories(2);
         apartment.setBasement("Yes");
         apartment.setMainroad("Yes");
-        apartment.setPrefarea("Yes");
+        apartment.setPrefArea("Yes");
         apartment.setGuestroom("Yes");
         apartment.setParking(2);
 
@@ -155,7 +155,7 @@ public class ApartmentInherenceTest {
         house.setBathrooms(2);
         house.setArea(100);
 
-        house.setAirconditioning("Yes");
+        house.setAirConditioning("Yes");
         house.setArea(100);
 
         System.out.println(house);
@@ -173,7 +173,7 @@ public class ApartmentInherenceTest {
         duplex.setStories(2);
         duplex.setBasement("Yes");
         duplex.setMainroad("Yes");
-        duplex.setPrefarea("Yes");
+        duplex.setPrefArea("Yes");
         duplex.setGuestroom("Yes");
         duplex.setParking(2);
 
